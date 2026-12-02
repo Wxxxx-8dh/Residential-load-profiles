@@ -1,0 +1,14 @@
+field,unit,description
+scenario_id,none,New simulation-case label; not a household ID
+step,15-minute intervals,Zero-based simulation interval index
+elapsed_hours,h,Relative simulation time; no calendar date
+hour_of_day,h,Modeled clock hour modulo 24
+phase_a_kw,kW,Aggregate fixed residential active demand on phase A; excludes EV charging
+phase_b_kw,kW,Aggregate fixed residential active demand on phase B; excludes EV charging
+phase_c_kw,kW,Aggregate fixed residential active demand on phase C; excludes EV charging
+total_residential_kw,kW,Sum of the three phase demands
+simulation_seed,none,Numerical experiment seed; not a customer or meter identifier
+simulation_days,days,Simulation duration
+rows,intervals,Number of intervals
+start_hour,h,Modeled starting hour
+split,none,Archived evaluation split used internally

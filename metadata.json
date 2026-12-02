@@ -1,0 +1,31 @@
+{
+  "title": "Processed aggregate residential-load simulation inputs",
+  "release_type": "Semi-synthetic scenario-adapted simulation inputs; not raw measurements",
+  "time_step_minutes": 15,
+  "reference_power_kw": 185,
+  "phase_weights": [
+    0.46,
+    0.32,
+    0.22
+  ],
+  "short_horizon_cases": 20,
+  "short_horizon_rows": 5760,
+  "continuous_180d_cases": 1,
+  "continuous_180d_rows": 17280,
+  "processing": {
+    "aggregation": "Sample 12 daily profiles with replacement per phase/day from the archived test split; average across profiles",
+    "alignment": "Circularly shift the average to a noon start and normalize by its daily mean",
+    "archetype": "a(h)=0.40+0.22*exp(-0.5*((h-7.5)/1.8)^2)+0.72*exp(-0.5*((h-19.5)/2.3)^2)",
+    "adaptation": "clip((0.85*a+0.15*normalized_measured_mean*mean(a))/1.12,0.26,1.15)",
+    "scaling": "Multiply by the phase weight and 185 kW; background_scale=1",
+    "csv_precision": "10 decimal places for kW"
+  },
+  "privacy": {
+    "calendar_dates": false,
+    "household_level_sequences": false,
+    "names_addresses_meter_account_ids": false,
+    "vehicle_records": false,
+    "source_row_indices": false
+  },
+  "provenance": "The original geographic source and redistribution permission are not established by the available project materials. This release does not establish newly collected measurements from a Chinese community."
+}
