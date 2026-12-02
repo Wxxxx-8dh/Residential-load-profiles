@@ -1,3 +1,8 @@
+# Residential-load-profiles
+Processed, aggregated residential load profiles for EV charging and phase-switching simulations: 20 matched 72-hour scenarios and one continuous 180-day scenario. Includes data documentation and validation scripts; excludes raw household records and personal identifiers.
+
+## Data documentation
+
 # Processed aggregate residential-load inputs
 
 Only processed, scenario-adapted fixed residential active-power demand is included. EV charging and individual household records are excluded.
@@ -18,6 +23,4 @@ Daily profiles are averaged across 12 sampled profiles per phase/day, normalized
 
 Names, addresses, meter/customer/account identifiers, source dates, source row indices, household-level sequences and vehicle/session records are not included. Only adapted phase-aggregate demand is released. 
 
-Run `python verify_data.py` to check hashes, allowed files and fields, row counts, time sequences and phase totals. The exported inputs were checked against archived representative 72-hour demands and the shared 180-day experiment input fingerprint. 
-
-
+Run `python verify_data.py` to check hashes, allowed files and fields, row counts, time sequences and phase totals. The exported inputs were checked against archived representative 72-hour demands and the shared 180-day experiment input fingerprint.
