@@ -26,6 +26,5 @@
     "names_addresses_meter_account_ids": false,
     "vehicle_records": false,
     "source_row_indices": false
-  },
-  "provenance": "The original geographic source and redistribution permission are not established by the available project materials. This release does not establish newly collected measurements from a Chinese community."
+  }
 }
